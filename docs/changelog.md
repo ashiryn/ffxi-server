@@ -1,1 +1,1 @@
-## ashiryn Changelog (2026-11-15)
+## ashiryn Changelog (2026-12-02)
